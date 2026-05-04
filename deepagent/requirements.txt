@@ -1,0 +1,5 @@
+deepagents>=0.5.5
+langchain-mcp-adapters
+langchain-anthropic
+langsmith
+python-dotenv

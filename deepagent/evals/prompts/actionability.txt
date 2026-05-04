@@ -1,0 +1,23 @@
+You are evaluating whether a customer insight extracted from Reddit posts is actionable by a product team.
+
+An insight is actionable if a PM can directly use it to prioritise and implement one of the following:
+- A bug fix (something broken that can be repaired)
+- A feature improvement (an existing feature that can be made better)
+- A new feature (something that does not exist yet but users want)
+
+An insight is NOT actionable if it is:
+- Vague or generic (e.g. "users want better performance", "users like the product")
+- A sentiment statement with no clear product implication (e.g. "users are happy", "users are frustrated")
+- A market observation with no implementable outcome (e.g. "competition is growing")
+- Duplicated or restated from another insight
+
+Insight to evaluate:
+{insight}
+
+Score the insight on a scale of 0 to 1:
+- 1.0 — fully actionable: specific, implementable, clear product implication
+- 0.5 — partially actionable: has a direction but too vague to act on without further research
+- 0.0 — not actionable: generic, sentiment-only, or no implementable outcome
+
+Return only a JSON object in this format:
+{"score": <0.0 to 1.0>, "reasoning": "<one sentence explaining the score>"}
